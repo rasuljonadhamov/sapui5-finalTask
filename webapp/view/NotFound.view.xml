@@ -1,0 +1,18 @@
+<mvc:View controllerName="sapui5finaltask.controller.NotFound"
+    height="100%"
+    xmlns:mvc="sap.ui.core.mvc"
+    xmlns="sap.m">
+    <Page id="notFoundPage" title="{i18n>notFoundTitle}">
+        <headerContent>
+            <Button id="notFoundCloseButton"
+                icon="sap-icon://decline"
+                type="Transparent"
+                tooltip="{i18n>closeTooltip}"
+                press=".onClose"/>
+        </headerContent>
+        <IllustratedMessage id="notFoundMessage"
+            illustrationType="sapIllus-PageNotFound"
+            title="{i18n>notFoundTitle}"
+            description="{i18n>notFoundText}"/>
+    </Page>
+</mvc:View>

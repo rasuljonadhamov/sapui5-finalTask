@@ -1,6 +1,55 @@
 <mvc:View controllerName="sapui5finaltask.controller.Main"
     xmlns:mvc="sap.ui.core.mvc"
+    xmlns:core="sap.ui.core"
     xmlns="sap.m">
-    <Page id="page" title="{i18n>title}">
+    <Page id="page" title="{mainView>/title}">
+        <headerContent>
+            <Button id="createButton"
+                text="{i18n>createButton}"
+                icon="sap-icon://add"
+                type="Emphasized"
+                press=".onCreate"/>
+        </headerContent>
+        <subHeader>
+            <Toolbar id="filterToolbar">
+                <SearchField id="searchField"
+                    width="50%"
+                    placeholder="{i18n>searchPlaceholder}"
+                    liveChange=".onFilter"
+                    search=".onFilter"/>
+                <MultiComboBox id="categoryFilter"
+                    width="50%"
+                    placeholder="{i18n>categoryFilterPlaceholder}"
+                    items="{
+                        path: '/Categories',
+                        sorter: { path: 'Name' },
+                        templateShareable: false
+                    }"
+                    selectionFinish=".onFilter">
+                    <core:Item key="{Name}" text="{Name}"/>
+                </MultiComboBox>
+            </Toolbar>
+        </subHeader>
+        <List id="productList"
+            mode="SingleSelectMaster"
+            growing="true"
+            growingThreshold="20"
+            noDataText="{i18n>noProducts}"
+            items="{
+                path: '/Products',
+                sorter: { path: 'Name' }
+            }"
+            selectionChange=".onSelectionChange"
+            updateFinished=".onUpdateFinished">
+            <ObjectListItem
+                title="{Name}"
+                number="{Price}"
+                numberUnit="{Currency}">
+                <attributes>
+                    <ObjectAttribute text="{Category}"/>
+                    <ObjectAttribute text="{Supplier}"/>
+                </attributes>
+            </ObjectListItem>
+        </List>
     </Page>
 </mvc:View>
