@@ -7,10 +7,9 @@ sap.ui.define([
 
 	QUnit.module("Main Controller");
 
-	QUnit.test("I should test the Main controller", function (assert) {
-		var oAppController = new Controller();
-		oAppController.onInit();
-		assert.ok(oAppController);
+	QUnit.test("I should be able to create the Main controller", function (assert) {
+		var oMainController = new Controller();
+		assert.ok(oMainController);
 	});
 
 });

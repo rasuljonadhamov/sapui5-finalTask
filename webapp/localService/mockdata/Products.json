@@ -1,0 +1,92 @@
+[
+    {
+        "ID": "1",
+        "Name": "Notebook Basic 15",
+        "Description": "15 inch notebook with 8 GB RAM and 256 GB SSD",
+        "Category": "Laptops",
+        "Supplier": "Very Best Screens",
+        "Price": "956.00",
+        "Currency": "USD"
+    },
+    {
+        "ID": "2",
+        "Name": "Notebook Professional 17",
+        "Description": "17 inch notebook with 32 GB RAM and 1 TB SSD",
+        "Category": "Laptops",
+        "Supplier": "Technocom",
+        "Price": "2299.00",
+        "Currency": "USD"
+    },
+    {
+        "ID": "3",
+        "Name": "Ultrabook Air 13",
+        "Description": "Light 13 inch ultrabook for travelling",
+        "Category": "Laptops",
+        "Supplier": "Red Point Stores",
+        "Price": "1249.00",
+        "Currency": "EUR"
+    },
+    {
+        "ID": "4",
+        "Name": "Flat Screen 24",
+        "Description": "24 inch Full HD monitor",
+        "Category": "Monitors",
+        "Supplier": "Very Best Screens",
+        "Price": "189.00",
+        "Currency": "USD"
+    },
+    {
+        "ID": "5",
+        "Name": "Ultra HD Monitor 27",
+        "Description": "27 inch 4K monitor with USB-C",
+        "Category": "Monitors",
+        "Supplier": "Technocom",
+        "Price": "449.00",
+        "Currency": "EUR"
+    },
+    {
+        "ID": "6",
+        "Name": "Wireless Mouse",
+        "Description": "Ergonomic wireless mouse",
+        "Category": "Accessories",
+        "Supplier": "Red Point Stores",
+        "Price": "29.90",
+        "Currency": "USD"
+    },
+    {
+        "ID": "7",
+        "Name": "Mechanical Keyboard",
+        "Description": "Keyboard with brown switches and backlight",
+        "Category": "Accessories",
+        "Supplier": "Technocom",
+        "Price": "89.00",
+        "Currency": "USD"
+    },
+    {
+        "ID": "8",
+        "Name": "USB-C Docking Station",
+        "Description": "Docking station with HDMI, LAN and 4 USB ports",
+        "Category": "Accessories",
+        "Supplier": "Very Best Screens",
+        "Price": "149.00",
+        "Currency": "EUR"
+    },
+    {
+        "ID": "9",
+        "Name": "Office Desk",
+        "Description": "Height adjustable desk 160 x 80 cm",
+        "Category": "Furniture",
+        "Supplier": "Office Line",
+        "Price": "520.00",
+        "Currency": "EUR"
+    },
+    {
+        "ID": "10",
+        "Name": "Office Chair",
+        "Description": "Ergonomic chair with lumbar support",
+        "Category": "Furniture",
+        "Supplier": "Office Line",
+        "Price": "310.00",
+        "Currency": "EUR"
+    }
+]
